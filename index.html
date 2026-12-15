@@ -4,45 +4,53 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="google-site-verification" content="OXFYV_ayFtVREAyx3X-t02qfCt4W3Coa0RMEpwSQXOU" />
+<meta name="google-site-verification" content="OXFYV_ayFtVREAyx3X-t02qfCt4W3Coa0RMEpwSQXOU">
 
 <title>MA TELECOM | Premium Mobile Shop</title>
 <meta name="description" content="MA Telecom - আপনার বিশ্বস্ত মোবাইল ফোন শপ। পছন্দের স্মার্টফোন অর্ডার করুন WhatsApp-এ।">
 
 <style>
 *{box-sizing:border-box}
+
 body{
 margin:0;
 background:#101010;
 color:white;
-font-family:Arial,sans-serif
+font-family:Arial,sans-serif;
 }
+
 header{
 background:#080808;
 text-align:center;
 padding:20px 10px;
-border-bottom:2px solid #d6ad45
+border-bottom:2px solid #d6ad45;
 }
+
 .logo{
 font-size:34px;
 font-weight:bold;
-color:#f3c65e
+color:#f3c65e;
 }
+
 .tagline{
 color:#ddd;
 font-size:12px;
-letter-spacing:3px
+letter-spacing:3px;
 }
+
 .hero{
 padding:45px 15px;
 text-align:center;
-background:linear-gradient(135deg,#332817,#090909)
+background:linear-gradient(135deg,#332817,#090909);
 }
+
 .hero h1{
 font-size:32px;
-color:#f4c75f
+color:#f4c75f;
 }
+
 .hero p{color:#ddd}
+
 .btn{
 display:inline-block;
 padding:13px 22px;
@@ -51,8 +59,9 @@ color:white;
 text-decoration:none;
 border-radius:8px;
 font-weight:bold;
-margin:8px
+margin:8px;
 }
+
 .search{
 display:block;
 width:92%;
@@ -63,28 +72,32 @@ border-radius:9px;
 border:1px solid #cba44b;
 background:#222;
 color:white;
-font-size:16px
+font-size:16px;
 }
+
 h2{
 text-align:center;
 color:#f2c45c;
-margin-top:30px
+margin-top:30px;
 }
+
 .products{
 display:grid;
 grid-template-columns:repeat(2,1fr);
 gap:12px;
 padding:12px;
 max-width:1100px;
-margin:auto
+margin:auto;
 }
+
 .card{
 background:#202020;
 border:1px solid #66512d;
 border-radius:12px;
 padding:12px;
-text-align:center
+text-align:center;
 }
+
 .phone{
 height:115px;
 background:#171717;
@@ -92,28 +105,33 @@ border-radius:9px;
 display:flex;
 align-items:center;
 justify-content:center;
-font-size:65px
+font-size:65px;
 }
+
 .card img{
 width:100%;
 height:160px;
 object-fit:contain;
 background:white;
-border-radius:9px
+border-radius:9px;
 }
+
 .card h3{
 font-size:15px;
 color:#f3ca70;
-min-height:35px
+min-height:35px;
 }
+
 .card p{
 font-size:13px;
-color:#ddd
+color:#ddd;
 }
+
 .price{
 color:#f3c65e!important;
-font-weight:bold
+font-weight:bold;
 }
+
 .order{
 display:block;
 background:#087d45;
@@ -122,24 +140,28 @@ padding:10px;
 border-radius:7px;
 text-decoration:none;
 font-weight:bold;
-margin-top:10px
+margin-top:10px;
 }
+
 .info{
 margin:25px 12px;
 padding:22px;
 background:#202020;
 border:1px solid #65502b;
 border-radius:12px;
-text-align:center
+text-align:center;
 }
+
 footer{
 background:#080808;
 padding:25px 12px;
 text-align:center;
 color:#ddd;
-margin-top:25px
+margin-top:25px;
 }
+
 footer h2{color:#f3c65e}
+
 @media(min-width:700px){
 .products{grid-template-columns:repeat(4,1fr)}
 }
@@ -157,13 +179,16 @@ footer h2{color:#f3c65e}
 <section class="hero">
 <h1>Welcome to MA TELECOM</h1>
 <p>আপনার পছন্দের স্মার্টফোন কিনুন সহজেই!</p>
-<a class="btn" href="https://wa.me/8801307009795">💬 WhatsApp Order</a>
+<a class="btn" href="https://wa.me/8801307009795">
+💬 WhatsApp Order
+</a>
 </section>
 
 <input class="search" id="search"
 placeholder="🔍 মোবাইলের নাম লিখে খুঁজুন...">
 
 <h2>📱 OUR MOBILE COLLECTION</h2>
+
 <div class="products" id="products"></div>
 
 <section class="info">
@@ -171,6 +196,7 @@ placeholder="🔍 মোবাইলের নাম লিখে খুঁজ�
 <p>📱 Mobile Phone Sales</p>
 <p>💬 WhatsApp: 01307009795</p>
 <p>💬 WhatsApp: 01789349761</p>
+
 <a class="btn" href="https://wa.me/8801307009795">
 অর্ডার করতে WhatsApp করুন
 </a>
@@ -225,10 +251,16 @@ function showPhones(list){
 container.innerHTML=list.map(name=>{
 
 if(name==="Vivo Y17"){
+
 return `
 <div class="card">
 
-<img src="vivo-y17.jpg" alt="Vivo Y17">
+<img
+src="./FB_IMG_1797350879018.jpg"
+alt="Vivo Y17"
+onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+
+<div class="phone" style="display:none">📱</div>
 
 <h3>📱 Vivo Y17</h3>
 
@@ -244,6 +276,7 @@ href="https://wa.me/8801789349761?text=${encodeURIComponent("আমি Vivo Y17 
 
 </div>
 `;
+
 }
 
 return `

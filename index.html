@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="Z66osWVb30j_TGcIImae_nk-wBvhYhAr5qAf248pnt0" />
+<title>MA TELECOM | Premium Mobile Shop</title>
+<meta name="description" content="MA Telecom - আপনার বিশ্বস্ত মোবাইল ফোন শপ। পছন্দের স্মার্টফোন অর্ডার করুন WhatsApp-এ।">
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101010;color:white;font-family:Arial,sans-serif}
+header{background:#080808;text-align:center;padding:20px 10px;border-bottom:2px solid #d6ad45}
+.logo{font-size:34px;font-weight:bold;color:#f3c65e}
+.tagline{color:#ddd;font-size:12px;letter-spacing:3px}
+.hero{padding:45px 15px;text-align:center;background:linear-gradient(135deg,#332817,#090909)}
+.hero h1{font-size:32px;color:#f4c75f}
+.hero p{color:#ddd}
+.btn{display:inline-block;padding:13px 22px;background:#087d45;color:white;text-decoration:none;border-radius:8px;font-weight:bold;margin:8px}
+.search{display:block;width:92%;max-width:550px;margin:22px auto;padding:15px;border-radius:9px;border:1px solid #cba44b;background:#222;color:white;font-size:16px}
+h2{text-align:center;color:#f2c45c;margin-top:30px}
+.products{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:12px;max-width:1100px;margin:auto}
+.card{background:#202020;border:1px solid #66512d;border-radius:12px;padding:12px;text-align:center}
+.phone{height:115px;background:#171717;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:65px}
+.card h3{font-size:15px;color:#f3ca70;min-height:35px}
+.card p{font-size:13px;color:#ddd}
+.price{color:#f3c65e!important;font-weight:bold}
+.order{display:block;background:#087d45;color:white;padding:10px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:10px}
+.info{margin:25px 12px;padding:22px;background:#202020;border:1px solid #65502b;border-radius:12px;text-align:center}
+footer{background:#080808;padding:25px 12px;text-align:center;color:#ddd;margin-top:25px}
+footer h2{color:#f3c65e}
+@media(min-width:700px){.products{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">👑 MA TELECOM</div>
+<div class="tagline">YOUR MOBILE, OUR PRIORITY</div>
+<p>📱 Your Trusted Mobile Phone Shop</p>
+</header>
+
+<section class="hero">
+<h1>Welcome to MA TELECOM</h1>
+<p>আপনার পছন্দের স্মার্টফোন কিনুন সহজেই!</p>
+<a class="btn" href="https://wa.me/8801610044396">💬 WhatsApp Order</a>
+</section>
+
+<input class="search" id="search" placeholder="🔍 মোবাইলের নাম লিখে খুঁজুন...">
+
+<h2>📱 OUR MOBILE COLLECTION</h2>
+<div class="products" id="products"></div>
+
+<section class="info">
+<h2>📞 Contact MA TELECOM</h2>
+<p>📱 Mobile Phone Sales</p>
+<p>💬 WhatsApp: 01610044396</p>
+<a class="btn" href="https://wa.me/8801610044396">অর্ডার করতে WhatsApp করুন</a>
+</section>
+
+<footer>
+<h2>👑 MA TELECOM</h2>
+<p>Your Mobile, Our Priority</p>
+<p>📞 01610044396</p>
+<p>© 2026 MA TELECOM. All Rights Reserved.</p>
+</footer>
+
+<script>
+const phones=[
+"Samsung S25 Ultra","Samsung S25+","Samsung S25","Samsung S24 Ultra",
+"Samsung S24 FE","Samsung A56","Samsung A36","Samsung A26",
+"Samsung A16","Samsung A06","iPhone 17 Pro Max","iPhone 17 Pro",
+"iPhone 17","iPhone 16 Pro Max","iPhone 16 Pro","iPhone 16 Plus",
+"iPhone 16","iPhone 15 Pro Max","iPhone 15","iPhone 14",
+"Redmi Note 14 Pro+","Redmi Note 14 Pro","Redmi Note 14",
+"Redmi 14C","Redmi 13","Redmi 12","Xiaomi 15 Ultra","Xiaomi 15",
+"Realme GT 7 Pro","Realme 14 Pro+","Realme 14 Pro","Realme 14",
+"Realme C75","Realme C65","OPPO Reno13 Pro","OPPO Reno13",
+"OPPO A5 Pro","OPPO A3x","Vivo V50","Vivo V40","Vivo Y29",
+"Vivo Y19s","Infinix Note 50 Pro","Infinix Hot 50 Pro+",
+"Infinix Smart 9","Tecno Camon 40 Pro","Tecno Spark 30 Pro",
+"Tecno Pova 6 Neo","OnePlus 13","Google Pixel 9 Pro",
+"Nothing Phone 3a","Samsung S23 Ultra","Samsung S23 FE",
+"Samsung A55","Samsung A35","Samsung A25","Samsung M35",
+"Samsung M15","iPhone 15 Plus","iPhone 14 Pro","iPhone 14 Plus",
+"iPhone 13","iPhone 13 Pro","Redmi Note 13 Pro+",
+"Redmi Note 13 Pro","Redmi Note 13","Redmi 13C","Poco X7 Pro",
+"Poco X7","Poco M7 Pro","Poco C75","Xiaomi 14T Pro",
+"Xiaomi 14T","Realme GT 6","Realme 13 Pro+","Realme 13 Pro",
+"Realme C55","OPPO Reno12 Pro","OPPO Reno12","OPPO A60",
+"Vivo V30 Pro","Vivo V30","Vivo Y28","Vivo Y18",
+"Infinix GT 20 Pro","Infinix Note 40 Pro","Infinix Hot 50",
+"Tecno Camon 30 Pro","Tecno Spark 20 Pro","Tecno Pova 6",
+"OnePlus 12","OnePlus Nord 4","Google Pixel 8 Pro",
+"Google Pixel 8a","Nothing Phone 2a","Motorola Edge 50 Pro",
+"Motorola G85","Nokia G42","Honor X9c","Honor 200 Pro"
+];
+
+const container=document.getElementById("products");
+
+function showPhones(list){
+container.innerHTML=list.map(name=>`
+<div class="card">
+<div class="phone">📱</div>
+<h3>${name}</h3>
+<p>RAM: জানতে যোগাযোগ করুন</p>
+<p>ROM: জানতে যোগাযোগ করুন</p>
+<p class="price">দাম জানতে WhatsApp করুন</p>
+<a class="order" target="_blank"
+href="https://wa.me/8801610044396?text=${encodeURIComponent("আমি "+name+" ফোনটি কিনতে চাই। দাম ও বিস্তারিত জানাবেন।")}">
+💬 অর্ডার করুন
+</a>
+</div>
+`).join("");
+}
+
+showPhones(phones);
+
+document.getElementById("search").addEventListener("input",function(){
+let value=this.value.toLowerCase();
+showPhones(phones.filter(phone=>phone.toLowerCase().includes(value)));
+});
+</script>
+
+</body>
+</html>

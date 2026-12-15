@@ -1,4 +1,191 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="google-site-verification" content="OXFYV_ayFtVREAyx3X-t02qfCt4W3Coa0RMEpwSQXOU" />
+
+<title>MA TELECOM | Premium Mobile Shop</title>
+<meta name="description" content="MA Telecom - আপনার বিশ্বস্ত মোবাইল ফোন শপ। পছন্দের স্মার্টফোন অর্ডার করুন WhatsApp-এ।">
+
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+background:#101010;
+color:white;
+font-family:Arial,sans-serif
+}
+header{
+background:#080808;
+text-align:center;
+padding:20px 10px;
+border-bottom:2px solid #d6ad45
+}
+.logo{
+font-size:34px;
+font-weight:bold;
+color:#f3c65e
+}
+.tagline{
+color:#ddd;
+font-size:12px;
+letter-spacing:3px
+}
+.hero{
+padding:45px 15px;
+text-align:center;
+background:linear-gradient(135deg,#332817,#090909)
+}
+.hero h1{
+font-size:32px;
+color:#f4c75f
+}
+.hero p{color:#ddd}
+.btn{
+display:inline-block;
+padding:13px 22px;
+background:#087d45;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+margin:8px
+}
+.search{
+display:block;
+width:92%;
+max-width:550px;
+margin:22px auto;
+padding:15px;
+border-radius:9px;
+border:1px solid #cba44b;
+background:#222;
+color:white;
+font-size:16px
+}
+h2{
+text-align:center;
+color:#f2c45c;
+margin-top:30px
+}
+.products{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+padding:12px;
+max-width:1100px;
+margin:auto
+}
+.card{
+background:#202020;
+border:1px solid #66512d;
+border-radius:12px;
+padding:12px;
+text-align:center
+}
+.phone{
+height:115px;
+background:#171717;
+border-radius:9px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:65px
+}
+.card img{
+width:100%;
+height:160px;
+object-fit:contain;
+background:white;
+border-radius:9px
+}
+.card h3{
+font-size:15px;
+color:#f3ca70;
+min-height:35px
+}
+.card p{
+font-size:13px;
+color:#ddd
+}
+.price{
+color:#f3c65e!important;
+font-weight:bold
+}
+.order{
+display:block;
+background:#087d45;
+color:white;
+padding:10px;
+border-radius:7px;
+text-decoration:none;
+font-weight:bold;
+margin-top:10px
+}
+.info{
+margin:25px 12px;
+padding:22px;
+background:#202020;
+border:1px solid #65502b;
+border-radius:12px;
+text-align:center
+}
+footer{
+background:#080808;
+padding:25px 12px;
+text-align:center;
+color:#ddd;
+margin-top:25px
+}
+footer h2{color:#f3c65e}
+@media(min-width:700px){
+.products{grid-template-columns:repeat(4,1fr)}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">👑 MA TELECOM</div>
+<div class="tagline">YOUR MOBILE, OUR PRIORITY</div>
+<p>📱 Your Trusted Mobile Phone Shop</p>
+</header>
+
+<section class="hero">
+<h1>Welcome to MA TELECOM</h1>
+<p>আপনার পছন্দের স্মার্টফোন কিনুন সহজেই!</p>
+<a class="btn" href="https://wa.me/8801307009795">💬 WhatsApp Order</a>
+</section>
+
+<input class="search" id="search"
+placeholder="🔍 মোবাইলের নাম লিখে খুঁজুন...">
+
+<h2>📱 OUR MOBILE COLLECTION</h2>
+<div class="products" id="products"></div>
+
+<section class="info">
+<h2>📞 Contact MA TELECOM</h2>
+<p>📱 Mobile Phone Sales</p>
+<p>💬 WhatsApp: 01307009795</p>
+<p>💬 WhatsApp: 01789349761</p>
+<a class="btn" href="https://wa.me/8801307009795">
+অর্ডার করতে WhatsApp করুন
+</a>
+</section>
+
+<footer>
+<h2>👑 MA TELECOM</h2>
+<p>Your Mobile, Our Priority</p>
+<p>📞 01307009795</p>
+<p>📞 01789349761</p>
+<p>© 2026 MA TELECOM. All Rights Reserved.</p>
+</footer>
+
 <script>
+
 const phones=[
 "Samsung S25 Ultra","Samsung S25+","Samsung S25","Samsung S24 Ultra",
 "Samsung S24 FE","Samsung A56","Samsung A36","Samsung A26",
@@ -29,55 +216,75 @@ const phones=[
 "Motorola G85","Nokia G42","Honor X9c","Honor 200 Pro"
 ];
 
+const allPhones=["Vivo Y17",...phones];
+
 const container=document.getElementById("products");
 
 function showPhones(list){
+
 container.innerHTML=list.map(name=>{
 
 if(name==="Vivo Y17"){
 return `
 <div class="card">
-<img src="vivo-y17.jpg"
-style="width:100%;height:160px;object-fit:contain;background:white;border-radius:9px"
-alt="Vivo Y17">
 
-<h3>Vivo Y17</h3>
+<img src="vivo-y17.jpg" alt="Vivo Y17">
+
+<h3>📱 Vivo Y17</h3>
+
 <p>RAM: 8GB</p>
 <p>ROM: 256GB</p>
+
 <p class="price">৳ ৭,৫০০ টাকা</p>
 
 <a class="order" target="_blank"
 href="https://wa.me/8801789349761?text=${encodeURIComponent("আমি Vivo Y17 8GB RAM 256GB ROM ফোনটি ৭৫০০ টাকায় অর্ডার করতে চাই।")}">
 💬 Vivo Y17 অর্ডার করুন
 </a>
-</div>`;
+
+</div>
+`;
 }
 
 return `
 <div class="card">
+
 <div class="phone">📱</div>
+
 <h3>${name}</h3>
+
 <p>RAM: জানতে যোগাযোগ করুন</p>
 <p>ROM: জানতে যোগাযোগ করুন</p>
+
 <p class="price">দাম জানতে WhatsApp করুন</p>
 
 <a class="order" target="_blank"
 href="https://wa.me/8801307009795?text=${encodeURIComponent("আমি "+name+" ফোনটি কিনতে চাই। দাম ও বিস্তারিত জানাবেন।")}">
 💬 অর্ডার করুন
 </a>
-</div>`;
-}).join("");
-}
 
-// Vivo Y17 তালিকায় যোগ
-const allPhones=["Vivo Y17",...phones];
+</div>
+`;
+
+}).join("");
+
+}
 
 showPhones(allPhones);
 
 document.getElementById("search").addEventListener("input",function(){
+
 let value=this.value.toLowerCase();
-showPhones(allPhones.filter(phone=>
+
+showPhones(
+allPhones.filter(phone=>
 phone.toLowerCase().includes(value)
-));
+)
+);
+
 });
+
 </script>
+
+</body>
+</html>
